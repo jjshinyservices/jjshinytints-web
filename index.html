@@ -553,6 +553,12 @@
     nav.links.open{visibility:visible; transition:transform .25s ease;}
     .menu-toggle{position:relative; z-index:70;}
   }
+  /* Meta-ad offer bar (only shown to visitors from Facebook/Instagram ads) */
+  .fb-offer{background:var(--accent); color:#fff; text-align:center; padding:10px 16px; font-size:.92rem; font-weight:600; line-height:1.4;}
+  .fb-offer a{color:#fff; text-decoration:underline; margin-left:8px; white-space:nowrap;}
+  .deposit-note{font-size:.8rem; color:var(--text-dim); margin:10px 0 0; max-width:520px;}
+  a.chip{color:var(--text); border-color:var(--accent);}
+  a.chip:hover{background:var(--accent); color:#fff;}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -608,6 +614,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
     </div>
   </div>
 </header>
+<div class="fb-offer" id="fbOffer" hidden>🔥 10% OFF Sides &amp; Back — Ceramic &amp; Ultra Nano. Code <strong>JJTINTS10</strong> <a href="https://api.leadconnectorhq.com/booking/F8aLK7OwOh4EWkoBAH4J" target="_blank" rel="noopener">Book Now →</a></div>
 
 <main id="top">
 
@@ -630,6 +637,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
           <a href="https://api.leadconnectorhq.com/booking/F8aLK7OwOh4EWkoBAH4J" class="btn btn-accent" target="_blank" rel="noopener">Book Now</a>
           <a href="https://wa.me/16892157275" class="btn btn-outline">WhatsApp Us</a>
         </div>
+        <p class="deposit-note">Reserve your spot with a 10% deposit — it goes toward your total. Free reschedule with 24h notice.</p>
       </div>
       <div class="hero-photo">
         <img width="800" height="1421" fetchpriority="high" src="/img/tint-maroon-ford-mustang.jpg" alt="Ceramic window tint on a maroon Ford Mustang — JJ Shiny Tints mobile job in Central Florida">
@@ -643,7 +651,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
       <div class="trust-item"><div class="icon" style="margin:0;">🛡️</div><div><div class="num">Lifetime</div><div class="lbl">Warranty on all film</div></div></div>
       <div class="trust-item"><div class="icon" style="margin:0;">🚐</div><div><div class="num">100% Mobile</div><div class="lbl">We come to you</div></div></div>
       <div class="trust-item"><div class="icon" style="margin:0;">📅</div><div><div class="num">5+ Years</div><div class="lbl">In business</div></div></div>
-      <div class="trust-item"><div class="icon" style="margin:0;">🧪</div><div><div class="num">Unite Auto Film</div><div class="lbl">Ceramic &amp; Ultra Nano</div></div></div>
+      <div class="trust-item"><div class="icon" style="margin:0;">🧪</div><div><div class="num">United Auto Film</div><div class="lbl">Ceramic &amp; Ultra Nano</div></div></div>
     </div>
   </div>
 
@@ -756,6 +764,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
 
       <div style="text-align:center; margin-top:28px;">
         <a href="https://api.leadconnectorhq.com/booking/F8aLK7OwOh4EWkoBAH4J" class="btn btn-accent" target="_blank" rel="noopener">Book Now</a>
+        <p class="deposit-note" style="margin:10px auto 0;">Reserve your spot with a 10% deposit — it goes toward your total. Free reschedule with 24h notice.</p>
       </div>
 
       <details style="margin-top:32px;">
@@ -840,7 +849,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
       <div class="chip-row">
         <span class="chip">Kissimmee</span>
         <span class="chip">Orlando</span>
-        <span class="chip">St. Cloud</span>
+        <a class="chip" href="/window-tint-st-cloud.html">St. Cloud</a>
         <span class="chip">Poinciana</span>
         <span class="chip">Celebration</span>
         <span class="chip">Davenport</span>
@@ -927,7 +936,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
         </details>
         <details>
           <summary>How do I book an appointment?</summary>
-          <p>Use the "Book Now" button on this site to open our online booking page, or just call, text, or WhatsApp us at (689) 215-7275.</p>
+          <p>Use the "Book Now" button on this site to open our online booking page, or just call, text, or WhatsApp us at (689) 215-7275. Online bookings are reserved with a 10% deposit that goes toward your total — reschedule free with 24 hours' notice (see our <a href="terms.html" style="color:var(--accent);">Terms</a>).</p>
         </details>
         <details>
           <summary>Do you offer financing or payment plans?</summary>
@@ -961,6 +970,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
           <span>Pick a day and time that works for you — takes less than a minute.</span>
           <a href="https://api.leadconnectorhq.com/booking/F8aLK7OwOh4EWkoBAH4J" class="btn btn-accent" style="margin-top:10px;" target="_blank" rel="noopener">Book Now</a>
           <a href="tel:+16892157275" class="btn btn-outline btn-sm" style="margin-top:4px;">Or Call/Text (689) 215-7275</a>
+          <span style="font-size:.8rem;">A 10% deposit reserves your spot and goes toward your total.</span>
         </div>
       </div>
     </div>
@@ -1047,13 +1057,13 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
       <form class="popup-form" id="popupForm">
         <input type="text" id="popupName" aria-label="Full name" placeholder="Full Name" required autocomplete="name">
         <input type="tel" id="popupPhone" aria-label="Phone number" placeholder="Phone Number" required autocomplete="tel">
-        <input type="email" id="popupEmail" aria-label="Email address" placeholder="Email Address" required autocomplete="email">
+        <input type="email" id="popupEmail" aria-label="Email address" placeholder="Email (optional)" autocomplete="email">
         <label class="popup-consent">
           <input type="checkbox" id="popupConsent" required>
           <span>I agree to receive promotional texts and emails from JJ Shiny Tints. Msg &amp; data rates may apply. Reply STOP to opt out.</span>
         </label>
         <p style="font-size:.72rem; color:var(--text-dim); margin:-6px 0 12px; text-align:left;">By booking, you also agree to our <a href="terms.html" style="color:var(--accent);" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</p>
-        <div class="popup-error" id="popupError">Please fill in every field and check the box above.</div>
+        <div class="popup-error" id="popupError">Please enter your name and phone, and check the box above.</div>
         <button type="submit" class="btn btn-accent">Get My Discount Code</button>
       </form>
     </div>
@@ -1074,6 +1084,17 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
   const setMenu = (open) => { links.classList.toggle('open', open); toggle.textContent = open ? '✕' : '☰'; toggle.setAttribute('aria-expanded', open); };
   toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  // ---- Meta ad offer bar: visitors from FB/IG ads see the 10% offer up front
+  // (organic/Google visitors still unlock the code through the popup) ----
+  (function(){
+    const qs = new URLSearchParams(location.search);
+    const src = (qs.get('utm_source') || '').toLowerCase();
+    const fromMeta = qs.has('fbclid') || ['facebook','fb','instagram','ig','meta'].indexOf(src) !== -1;
+    if (fromMeta) { try { sessionStorage.setItem('jjFromMeta','1'); } catch(e){} }
+    let seen = fromMeta; try { seen = seen || sessionStorage.getItem('jjFromMeta') === '1'; } catch(e){}
+    if (seen) document.getElementById('fbOffer').hidden = false;
+  })();
 
   // ---- Lead popup ----
   // JOSE: replace these two lines with your real discount code and GHL webhook URL (see comment above).
@@ -1128,7 +1149,7 @@ src="https://www.facebook.com/tr?id=1509451804168738&ev=PageView&noscript=1"
     const email = document.getElementById('popupEmail').value.trim();
     const consent = document.getElementById('popupConsent').checked;
 
-    if (!name || !phone || !email || !consent) {
+    if (!name || !phone || !consent) {
       popupError.style.display = 'block';
       return;
     }
